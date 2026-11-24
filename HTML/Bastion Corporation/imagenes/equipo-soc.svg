@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b1a"/><stop offset="1" stop-color="#0b2347"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g stroke="#1b4a8a" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M0 60 H120 L150 90 H260"/><path d="M800 60 H680 L650 90 H540"/>
+    <path d="M0 410 H100 L130 440"/><path d="M800 410 H700 L670 440"/>
+  </g>
+  <path d="M400 108 l30 10 v30 c0 20 -12 32 -30 41 c-18 -9 -30 -21 -30 -41 v-30 z" fill="none" stroke="#00e5ff" stroke-width="3"/>
+  <text x="400" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="4" fill="#fff">CENTRO DE OPERACIONES (SOC)</text>
+  <text x="400" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#7fa6d9">VIGILANCIA 24/7 · RESPUESTA ANTE INCIDENTES</text>
+  <text x="400" y="430" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#4d8dff">BASTION CORPORATION</text>
+  
+  <g>
+    <path d="M68 330 v-40 a62 52 0 0 1 124 0 v40 z" fill="#0a2a66"/>
+    <path d="M116 244 l14 26 l14 -26 z" fill="#e8f1ff"/>
+    <rect x="121" y="222" width="18" height="26" fill="#d9a27a"/>
+    <circle cx="130" cy="190" r="34" fill="#d9a27a"/>
+    <path d="M96 168 a34 34 0 0 1 68 0 v30 h-8 v-22 h-52 v22 h-8 z" fill="#3a2412"/>
+    <circle cx="118" cy="192" r="3.5" fill="#1a1a2e"/><circle cx="142" cy="192" r="3.5" fill="#1a1a2e"/>
+    <path d="M120 206 q10 8 20 0" stroke="#1a1a2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="130" y="360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">Irene Campos</text>
+    <text x="130" y="382" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#00e5ff">Analista SOC</text>
+  </g>
+  <g>
+    <path d="M268 330 v-40 a62 52 0 0 1 124 0 v40 z" fill="#1e6fd9"/>
+    <path d="M316 244 l14 26 l14 -26 z" fill="#e8f1ff"/>
+    <rect x="321" y="222" width="18" height="26" fill="#f1c9a5"/>
+    <circle cx="330" cy="190" r="34" fill="#f1c9a5"/>
+    <path d="M297 170 a33 33 0 0 1 66 0 q-33 -22 -66 0z" fill="#111"/>
+    <circle cx="318" cy="192" r="3.5" fill="#1a1a2e"/><circle cx="342" cy="192" r="3.5" fill="#1a1a2e"/>
+    <path d="M320 206 q10 8 20 0" stroke="#1a1a2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="330" y="360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">Pablo Núñez</text>
+    <text x="330" y="382" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#00e5ff">Pentester</text>
+  </g>
+  <g>
+    <path d="M468 330 v-40 a62 52 0 0 1 124 0 v40 z" fill="#0a2a66"/>
+    <path d="M516 244 l14 26 l14 -26 z" fill="#e8f1ff"/>
+    <rect x="521" y="222" width="18" height="26" fill="#a86f48"/>
+    <circle cx="530" cy="190" r="34" fill="#a86f48"/>
+    <path d="M496 168 a34 34 0 0 1 68 0 v30 h-8 v-22 h-52 v22 h-8 z" fill="#222"/>
+    <circle cx="518" cy="192" r="3.5" fill="#1a1a2e"/><circle cx="542" cy="192" r="3.5" fill="#1a1a2e"/>
+    <path d="M520 206 q10 8 20 0" stroke="#1a1a2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="530" y="360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">Sara Molina</text>
+    <text x="530" y="382" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#00e5ff">Forense digital</text>
+  </g>
+  <g>
+    <path d="M638 330 v-40 a62 52 0 0 1 124 0 v40 z" fill="#1e6fd9"/>
+    <path d="M686 244 l14 26 l14 -26 z" fill="#e8f1ff"/>
+    <rect x="691" y="222" width="18" height="26" fill="#f1c9a5"/>
+    <circle cx="700" cy="190" r="34" fill="#f1c9a5"/>
+    <path d="M667 170 a33 33 0 0 1 66 0 q-33 -22 -66 0z" fill="#8a5a2b"/>
+    <circle cx="688" cy="192" r="3.5" fill="#1a1a2e"/><circle cx="712" cy="192" r="3.5" fill="#1a1a2e"/>
+    <path d="M690 206 q10 8 20 0" stroke="#1a1a2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="700" y="360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">Hugo Prieto</text>
+    <text x="700" y="382" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#00e5ff">Resp. incidentes</text>
+  </g>
+</svg>

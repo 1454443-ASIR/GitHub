@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo</title>
+    <style>
+        table, td, th, tr{
+            border: 1px solid skyblue;
+        }
+        nav, ul{
+            display:flex;
+            list-style: none;
+            gap: 20px
+        }
+        nav, ul, li{
+            display: inline-block;
+            padding: 6px;
+        }
+        body{
+            background-image: url(imagenes/fondo-web.svg);
+            color:white
+        }
+        img{
+            width:700px
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li> <a href="inicio.html">Inicio</a></li>
+                <li> <a href="equipo.html">Equipo</a></li>
+                <li> <a href="contacto.html">Contacto</a></li>
+                <li> <a href="ubicacion.html">Ubicación</a></li>
+                <li> <a href="catalogo.html">Catálogo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <table>
+        <tr>
+            <th>
+                <img src="imagenes/servicio-monitorizacion.svg">
+            </th>
+            <th>
+                <img src="imagenes/servicio-pentesting.svg">
+            </th>
+        </tr>
+        <tr>
+            <td> <b>Monitorización SOC</b> <br>
+                Nuestro centro de operaciones vigila tu red las 24 horas, todos los días del año. Detectamos comportamientos sospechosos en tiempo real y respondemos de inmediato para frenar cualquier ataque.</td>
+            <td><b>Auditoría y Pentesting</b> <br>
+Un terminal que analiza un servidor y detecta una vulnerabilidad crítica, junto a una diana con un punto rojo que representa el objetivo.</td>
+        </tr>
+        <tr>
+            <td><b>PRECIO</b></td>
+            <td><b>PRECIO</b></td>
+        </tr>
+        <tr>
+            <td>2€</td>
+            <td>4€</td>
+        </tr>
+
+    </table>
+</body>
+</html>

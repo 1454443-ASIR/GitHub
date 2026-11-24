@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b1a"/>
+      <stop offset="1" stop-color="#0b2347"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e6fd9"/>
+      <stop offset="1" stop-color="#0a2a66"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#4d8dff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- circuit lines -->
+  <g stroke="#1b4a8a" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M0 120 H140 L180 160 H260"/>
+    <path d="M0 220 H90 L130 260 H230"/>
+    <path d="M0 340 H120 L160 300 H250"/>
+    <path d="M800 120 H660 L620 160 H540"/>
+    <path d="M800 220 H710 L670 260 H570"/>
+    <path d="M800 340 H680 L640 300 H550"/>
+  </g>
+  <g fill="#00e5ff">
+    <circle cx="260" cy="160" r="5"/><circle cx="230" cy="260" r="5"/><circle cx="250" cy="300" r="5"/>
+    <circle cx="540" cy="160" r="5"/><circle cx="570" cy="260" r="5"/><circle cx="550" cy="300" r="5"/>
+  </g>
+
+  <!-- shield -->
+  <g filter="url(#glow)">
+    <path d="M400 40 L520 80 V210 C520 290 470 340 400 375 C330 340 280 290 280 210 V80 Z"
+          fill="url(#shield)" stroke="url(#accent)" stroke-width="5"/>
+  </g>
+
+  <!-- bastion tower -->
+  <g fill="#e8f1ff">
+    <path d="M360 120 h16 v18 h16 v-18 h16 v18 h16 v-18 h16 v40 h-80 z"/>
+    <path d="M365 160 h70 v125 h-70 z"/>
+    <path d="M355 285 h90 v14 h-90 z"/>
+  </g>
+  <!-- gate / keyhole -->
+  <path d="M385 285 v-35 a15 15 0 0 1 30 0 v35 z" fill="#0a2a66"/>
+  <circle cx="400" cy="205" r="13" fill="#0a2a66"/>
+  <rect x="396" y="205" width="8" height="22" rx="2" fill="#00e5ff"/>
+  <circle cx="400" cy="203" r="6" fill="#00e5ff"/>
+
+  <!-- text -->
+  <text x="400" y="430" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="46" font-weight="700" letter-spacing="8" fill="#ffffff">BASTION</text>
+  <text x="400" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="18" letter-spacing="14" fill="#00e5ff">CORPORATION</text>
+  <text x="400" y="488" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="12" letter-spacing="3" fill="#7fa6d9">CIBERSEGURIDAD · PROTEGEMOS TU FORTALEZA DIGITAL</text>
+</svg>

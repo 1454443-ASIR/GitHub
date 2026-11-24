@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b1a"/><stop offset="1" stop-color="#0b2347"/></linearGradient>
+  <filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g stroke="#1b4a8a" stroke-width="2" fill="none" opacity="0.6"><path d="M0 80 H120 L150 110 H250"/><path d="M800 80 H680 L650 110 H550"/><path d="M0 380 H110 L140 350"/><path d="M800 380 H690 L660 350"/></g>
+  <!-- dashboard -->
+  <rect x="100" y="120" width="600" height="250" rx="12" fill="#07122b" stroke="#1e6fd9" stroke-width="3"/>
+  <!-- chart -->
+  <g filter="url(#g)"><polyline points="120,300 180,270 240,285 300,230 360,250 420,190 480,220 540,160 600,200 680,150" fill="none" stroke="#00e5ff" stroke-width="3"/></g>
+  <g stroke="#1b4a8a" stroke-width="1"><line x1="120" y1="320" x2="680" y2="320"/><line x1="120" y1="260" x2="680" y2="260"/><line x1="120" y1="200" x2="680" y2="200"/></g>
+  <circle cx="540" cy="160" r="8" fill="#ff5f56"/>
+  <!-- stat cards -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="120" y="136" width="130" height="44" rx="8" fill="#0a2a66"/><text x="132" y="155" font-size="11" fill="#7fa6d9">DISPONIBILIDAD</text><text x="132" y="173" font-size="16" font-weight="700" fill="#27c93f">24/7 · 365</text>
+    <rect x="262" y="136" width="130" height="44" rx="8" fill="#0a2a66"/><text x="274" y="155" font-size="11" fill="#7fa6d9">ALERTAS HOY</text><text x="274" y="173" font-size="16" font-weight="700" fill="#ffbd2e">128</text>
+    <rect x="404" y="136" width="130" height="44" rx="8" fill="#0a2a66"/><text x="416" y="155" font-size="11" fill="#7fa6d9">AMENAZAS BLOQ.</text><text x="416" y="173" font-size="16" font-weight="700" fill="#00e5ff">17</text>
+  </g>
+  <!-- clock -->
+  <g transform="translate(640 158)"><circle r="20" fill="none" stroke="#00e5ff" stroke-width="3"/><path d="M0 -11 V0 L8 6" stroke="#00e5ff" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <text x="400" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="4" fill="#fff">MONITORIZACIÓN SOC 24/7</text>
+  <text x="400" y="420" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#4d8dff">BASTION CORPORATION</text>
+</svg>

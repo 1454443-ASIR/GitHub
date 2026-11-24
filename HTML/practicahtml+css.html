@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title></title>
+    </head>
+<body>
+<fieldset>
+<legend>Formulario de reservas</legend>
+    <p>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Escriba su nombre aquí">
+    </p>
+
+    <p>
+       <label for="email">Correo</label>
+       <input type="email" id="email" name="email" required placeholder="123456@gmail.com"> 
+    </p>
+
+    <p>
+        <label for="Curso">Curso:</label>
+        <select id="Curso" name="curso">
+            <option value="1º ASIR">1º ASIR</option>
+            <option value="2º ASIR">2º ASIR</option>
+        </select>
+    </p>
+</fieldset>
+<fieldset>
+    <form>
+            <legend>Datos adicionales</legend>
+            <label> <input type="radio" name="1º" value="1º">Curso 1º</label>
+            <label> <input type="radio" name="2º" value="2º">Curso 2º</label>
+        <br>
+            <label for="fecha">Fecha</label>
+            <input type="date" name="fecha" id="fecha">
+
+            <p>
+                <label for="texto">Escriba su reseña</label>
+                <textarea id="texto" name="texto" rows="3" cols="10" maxlength="200" placeholder="Escriba aquí"></textarea>
+            </p>
+            <button type="submit">Reservar</button>
+    </form>
+</fieldset>
+</body>
+</html>
