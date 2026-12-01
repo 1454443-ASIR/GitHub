@@ -4,17 +4,140 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Twinkle+Star&display=swap" rel="stylesheet">    <style>
         .rojo{
-            colo: red;
+            color: red;
         }
 
         .negrita{
             font-weight: bold;
+
+        }
+        p.negrita::first-letter{
+            font-size: 100px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            background-image: url(imagenes/imagen2.jpg);
+        }
+        a:hover{
+            text-decoration: overline;
+            background-color: aquamarine;
+        }
+        a:visited{
+            background-image: url(acme/Contacto.html);
+            text-decoration: line-through;
+        }
+        input:focus{
+            border: 5px solid blue;
+            outline: none;
+        }
+        li,menu{
+            display: inline;
+            margin-right: 30px;
+            margin-left: 30px;
+        }
+        header{
+            background-image: url(imagenes/imagen2.jpg);
+        }
+        h2{
+            font-family: 'Twinkle Star', cursive;
+            font-weight: 400px;
+            font-style: normal;
+        }
+
+        li.viñetas{
+            list-style-image: url(imagenes/imagen2.jpg);
+            margin: 10px; padding: 10px;
+            background-image: url(imagenes/imagen2.jpg);
+        }
+        .productos{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .producto{
+            flex: 1 1 250px;
+            max-width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: #fff;
+            border-radius: 12px;   
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .1)
+        }
+        .producto img{
+            width: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .producto .precio{
+            font-weight: bold;
+            color: #2c7a7b;
+        }
+        .producto button{
+            margin-top: auto;
+            padding: .5rem 1rem;
+            border: none;
+            background: #2c7a7b;
+            color: #fff;
+            border-radius: 6px;
+            cursor: pointer;
         }
     </style>
 </head>
 <body>
-    <p class="rojo negrita">Esto está en rojo y negrita</p>
+    <header>
+        <nav>
+            <ul>
+                <li class="menu"> <a href="pimiento.html">Pimiento</a> </li>
+                <li class="menu"> <a href="segundo.html">Segundo</a> </li>
+            </ul>
+        </nav>
+    </header>
+    
+    <p class="negrita rojo">Esto está en rojo y negrita</p>
+    <a href="https://google.com">Google</a>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="fecha">Fecha</label>
+        <input type="date" name="fecha" id="fecha">
+    </form>
+    <form>
+        <label for="correo">Correo</label>
+        <input type="email" name="correo" id="correo">
+    </form>
+    <div style="height: 200px; border: 1px solid black; overflow: auto;">
+        <div style="height: 50%; border: 1px solid red"></div>
+    </div>
+    <h2>Fuente dosis</h2>
+
+    <ul>
+        <li class="viñetas">jhgfdsa</li>
+    </ul>
+    <section class="catalogo">
+        <h2>Nuestros productos</h2>
+        <div class="productos">
+            <article class="producto">
+                <img src="imagenes/teclado mecanico.jpg" alt="foto">
+                <h3>teclado mecánico</h3>
+                <p class="precio">49,99 €</p>
+                <button>Comprar</button>
+            </article>
+            <article class="producto">
+                <img src="imagenes/raton.jpg" alt="foto">
+                <h3>ratón</h3>
+                <p class="precio">49,99 €</p>
+                <button>Comprar</button>
+            </article>
+            <article class="producto">
+                <img src="imagenes/monitor.jpg" alt="foto">
+                <h3>monitor</h3>
+                <p class="precio">49,99 €</p>
+                <button>Comprar</button>
+            </article>
+        </div>
+    </section>
 </body>
 </html>
