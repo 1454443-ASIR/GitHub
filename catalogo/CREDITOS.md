@@ -1,0 +1,1 @@
+Este es mi catálogo de productos. Toda la estructura de html y css es la misma que la de clase, he querido añadir animaciones al catálogo, como la de shakeY que se reproduce al pasar el ratón por las tarjetas. 

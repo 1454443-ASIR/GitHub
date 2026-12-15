@@ -13,7 +13,7 @@
 
 body {
  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
- background: var(--fondo);
+ background: var(--fondo) url("../img/fondo.gif") center / cover no-repeat fixed;
  color: var(--texto);
  line-height: 1.5;
 }
@@ -83,10 +83,14 @@ body {
  transform: translateY(-4px);
  box-shadow: 0 8px 20px rgba(0,0,0,.15);
 }
+.card:hover .boton {
+ animation: shakeY 1s;
+}
 .boton:focus-visible {
  outline: 3px solid #111;
  outline-offset: 2px;
 }
 @media (prefers-reduced-motion: reduce) {
  .card { transition: none; }
+ body { background: var(--fondo); }
 }
