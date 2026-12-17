@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .server-card { 
+            border: 1px solid #e2e8f0; 
+            border-radius: 8px; 
+            padding: 20px; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05); 
+        } 
+
+        .status-dot { 
+        width: 12px; 
+        height: 12px; 
+        border-radius: 50%; 
+        display: inline-block; 
+        } 
+
+        .status-dot.online { 
+        background-color: #38a169; 
+        } 
+
+        .status-dot.offline { background-color: #e53e3e;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="server-card">
+        <h2>Server Status</h2>
+        <p>Status: <span class="status-dot online"></span> Online</p>
+        <p>Uptime: 99.99%</p>
+        <p>Last Checked: 2024-06-01 12:00 PM</p>
+    </div>
+    <div class="server-card">
+        <h2>Server Status</h2>
+        <p>Status: <span class="status-dot offline"></span> Offline</p>
+        <p>Uptime: 95.00%</p>
+        <p>Last Checked: 2024-06-01 12:00 PM</p>
+    </div>
+</body>
+</html>
